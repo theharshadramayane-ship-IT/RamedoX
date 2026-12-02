@@ -27,3 +27,21 @@ RamedoX is currently in its prototype development stage. Features are being deve
 ## Repository
 
 This repository contains the source code and development documentation for the RamedoX prototype.
+
+
+## Problem Statement
+
+Video-sharing platforms allow users to upload and watch videos, but video playback can become difficult when users have slow or unstable internet connections.
+
+Large video files may take more time to load and consume significant network bandwidth. This can result in buffering and a poor viewing experience.
+
+RamedoX aims to address this problem by developing a video-sharing prototype that explores video uploading, video processing, and multiple video resolutions.
+
+The project focuses on:
+- Uploading video files through a web interface.
+- Processing videos using FFmpeg.
+- Exploring 360p and 720p video output.
+- Providing a simple interface for video playback.
+- Improving the viewing experience for users with limited internet bandwidth.
+
+**Development note:** Features that are not yet implemented or tested will be documented as planned or in progress.
