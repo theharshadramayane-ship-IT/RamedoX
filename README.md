@@ -192,3 +192,26 @@ It is responsible for handling communication between the frontend and the video 
 
 The backend is designed to keep application logic separate from the frontend interface.
 
+
+
+## FastAPI Setup
+
+FastAPI is used to build the backend API services of RamedoX.
+
+### Why FastAPI?
+
+- Simple and easy-to-use Python framework.
+- Supports REST API development.
+- Provides automatic API documentation.
+- Supports asynchronous request handling.
+- Integrates with Python libraries.
+
+### Backend Setup
+
+1. Install Python.
+2. Open the project directory.
+3. Navigate to the backend directory.
+4. Install the required Python packages.
+5. Start the FastAPI application.
+
+FastAPI provides the foundation for handling video-related requests in RamedoX.
