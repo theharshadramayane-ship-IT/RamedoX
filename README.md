@@ -526,3 +526,22 @@ Contributions and suggestions are welcome to improve RamedoX.
 - Explain the purpose of each change.
 
 All contributions should help improve the functionality, performance, or documentation of RamedoX.
+
+
+## License and Project Status
+
+### Project Status
+
+RamedoX is a video-sharing platform prototype focused on video uploading, video processing, and playback.
+
+The project is under development. Some features may be incomplete or planned for future implementation.
+
+### License
+
+A license has not yet been specified for this repository.
+
+A suitable open-source license can be selected and added to the repository in a separate `LICENSE` file.
+
+### Project Goal
+
+The long-term goal of RamedoX is to explore a simple and efficient video-sharing experience with multiple video quality options.
