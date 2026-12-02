@@ -2,146 +2,159 @@
 
 **A Video Sharing Platform Prototype**
 
-RamedoX is a video-sharing platform prototype focused on making video uploading, processing, and playback accessible and efficient.
+RamedoX is a video-sharing platform prototype focused on video uploading, video processing, and browser-based playback. It explores how multiple video resolutions can help provide a better viewing experience for users with different internet connection speeds.
 
-The project explores the core workflow of a video platform, starting with video uploads and video processing using FFmpeg.
+The current prototype uses **Python, FastAPI, and FFmpeg** to upload videos, generate 360p and 720p versions, and make them available for playback.
 
-## Project Overview
+---
 
-The initial goal of RamedoX is to develop a working prototype that demonstrates:
+## 1. Project Overview
+
+The initial development goal of RamedoX is to demonstrate the core workflow of a video-sharing platform:
+
+- Upload a video through a web interface.
+- Receive and handle the video using a FastAPI backend.
+- Process the uploaded video using FFmpeg.
+- Generate 360p and 720p video versions.
+- Play processed videos through a browser-based video player.
+- Switch between available video qualities.
+- Test playback under simulated slow network conditions.
+
+RamedoX is currently a working prototype of these core functionalities. It is not yet a complete production-ready video-sharing platform.
+
+## 2. Problem Statement
+
+Video-sharing platforms allow users to upload and watch videos, but playback can become difficult when users have slow or unstable internet connections.
+
+Large video files can consume significant bandwidth and may take longer to load. This can lead to buffering and a poor viewing experience.
+
+RamedoX explores a solution by processing uploaded videos into multiple resolutions, allowing viewers to choose between available quality options.
+
+The prototype focuses on:
 
 - Video uploading through a web interface.
-- Backend processing using Python and FastAPI.
-- Video quality conversion using FFmpeg.
-- Support for 360p and 720p video outputs.
-- Video playback through a web-based player.
+- Backend video processing using FFmpeg.
+- Generating 360p and 720p video versions.
+- Browser-based video playback.
+- Testing different video qualities under simulated network limitations.
 
-## Project Vision
+## 3. Project Objectives
 
-To explore the development of an accessible video-sharing platform that can support creators and viewers, including users with limited internet connectivity.
+1. Develop a working video-sharing platform prototype.
+2. Implement video uploading using FastAPI.
+3. Integrate FFmpeg with the Python backend.
+4. Generate multiple video resolutions, including 360p and 720p.
+5. Provide browser-based video playback.
+6. Implement and verify video quality switching.
+7. Test playback under simulated Slow 3G network conditions.
+8. Build practical experience with backend development and video processing.
 
-## Current Development Stage
+## 4. Project Vision
 
-RamedoX is currently in its prototype development stage. Features are being developed and tested incrementally.
+The long-term vision of RamedoX is to explore an accessible and efficient video-sharing experience for creators and viewers, including users with limited internet connectivity.
 
-## Repository
+The project will be developed incrementally, starting with a reliable core video workflow before introducing advanced infrastructure and platform features.
 
-This repository contains the source code and development documentation for the RamedoX prototype.
-
-
-## Problem Statement
-
-Video-sharing platforms allow users to upload and watch videos, but video playback can become difficult when users have slow or unstable internet connections.
-
-Large video files may take more time to load and consume significant network bandwidth. This can result in buffering and a poor viewing experience.
-
-RamedoX aims to address this problem by developing a video-sharing prototype that explores video uploading, video processing, and multiple video resolutions.
-
-The project focuses on:
-- Uploading video files through a web interface.
-- Processing videos using FFmpeg.
-- Exploring 360p and 720p video output.
-- Providing a simple interface for video playback.
-- Improving the viewing experience for users with limited internet bandwidth.
-
-**Development note:** Features that are not yet implemented or tested will be documented as planned or in progress.
-
-## Project Objectives
-
-The main objectives of RamedoX are:
-
-1. To develop a simple video-sharing platform prototype.
-2. To allow users to upload video files.
-3. To explore video processing using FFmpeg.
-4. To generate different video resolutions, such as 360p and 720p.
-5. To provide a simple video playback interface.
-6. To explore ways to reduce bandwidth usage through lower-resolution video options.
-7. To build practical experience with backend development and video processing.
-
-## Target Audience
-
-RamedoX is designed as a prototype for users who want a simple video-sharing and playback experience.
+## 5. Target Audience
 
 Potential target users include:
 
-- **Students:** For exploring and sharing educational video content.
-- **Content Creators:** For uploading and sharing video files.
-- **Users with Slow Internet:** For exploring lower-resolution playback options.
-- **Developers:** For learning about video uploading, backend APIs, and video processing.
+- **Students:** Sharing and watching educational video content.
+- **Content Creators:** Uploading and sharing video content.
+- **Users with Slow Internet:** Exploring lower-resolution playback options.
+- **Developers:** Learning about backend APIs, video processing, and streaming workflows.
 
-The current project is a prototype and may be extended to support a wider audience in the future.
+These are intended audiences; the current prototype does not yet implement complete user accounts or creator-viewer management.
 
-## Key Features
+## 6. Key Features and Implementation Status
 
-The RamedoX prototype focuses on the following features:
+| Feature | Description | Status |
+|---|---|---|
+| Video Upload | Upload video files through the application | Implemented and tested |
+| Backend API | Handle video requests using FastAPI | Implemented and tested |
+| FFmpeg Integration | Process uploaded videos | Implemented and tested |
+| 360p Transcoding | Generate a lower-resolution video | Implemented and tested |
+| 720p Transcoding | Generate a higher-resolution video | Implemented and tested |
+| Video Playback | Play processed videos in a browser | Implemented and tested |
+| Quality Switching | Switch between 360p and 720p | Tested successfully |
+| Video Listing API | Retrieve uploaded video information | Implemented and tested |
+| Video Details API | Retrieve information for an individual video | Implemented and tested |
+| Slow 3G Testing | Test playback using browser network throttling | Tested successfully |
+| Complete Frontend UI | Full video-sharing user interface | Not yet developed |
+| Database Storage | Persistent video metadata storage | Planned |
+| User Authentication | User registration and login | Planned |
 
-- **Video Upload:** Upload video files through the application.
-- **Video Processing:** Process uploaded videos using FFmpeg.
-- **Multiple Resolutions:** Explore 360p and 720p video conversion.
-- **Video Playback:** Provide a browser-based video playback interface.
-- **Video Management:** Maintain information about uploaded videos.
-- **Simple User Interface:** Provide a straightforward interface for uploading and watching videos.
-
-**Note:** Some features may still be under development. Their implementation and testing status will be updated as the project progresses.
-
-
-## Technology Stack
-
-RamedoX uses the following technologies for its prototype:
+## 7. Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | Python | Backend programming |
-| FastAPI | Building backend APIs |
-| FFmpeg | Video processing and conversion |
-| HTML | Structuring web pages |
-| CSS | Styling the user interface |
+| FastAPI | Backend API development |
+| Uvicorn | Running the FastAPI application |
+| FFmpeg | Video processing and transcoding |
+| HTML | Web page structure |
+| CSS | Basic frontend styling |
 | JavaScript | Frontend interactions |
 | HTML5 Video | Browser-based video playback |
-| Git and GitHub | Version control and project hosting |
+| HTTP | Communication between frontend and backend |
+| Git | Version control |
+| GitHub | Source code hosting |
 
-The technology stack may be extended as new requirements are implemented.
+## 8. System Architecture
 
+RamedoX follows a basic frontend, backend, and video-processing architecture.
 
-## System Architecture
+### 8.1 Frontend Layer
 
-RamedoX follows a frontend and backend architecture.
+The current frontend contains basic testing pages:
 
-### 1. Frontend Layer
-- Provides the video upload interface.
-- Displays available video information.
-- Provides the video playback page.
-- Communicates with the backend APIs.
+- `index.html`: Used to test video uploading.
+- `player.html`: Used to test video playback and quality switching.
 
-### 2. Backend Layer
-- Uses Python and FastAPI.
-- Handles video upload requests.
-- Manages video-related information.
-- Coordinates video processing tasks.
+These pages are currently testing interfaces, not a complete production frontend.
 
-### 3. Video Processing Layer
-- Uses FFmpeg for video conversion.
-- Explores generating 360p and 720p versions.
-- Stores processed video files for playback.
+### 8.2 Backend Layer
 
-### 4. Playback Layer
-- Uses the browser's HTML5 video player.
-- Allows users to watch available video files.
+The backend is developed using Python and FastAPI.
 
-### Basic Workflow
+Its responsibilities include:
 
-1. User selects and uploads a video.
-2. Frontend sends the video to the backend.
-3. Backend handles the upload.
-4. FFmpeg processes the video into different resolutions.
-5. Processed videos are made available for playback.
-6. User selects and watches a video.
+- Receiving video upload requests.
+- Saving uploaded video files.
+- Calling the video transcoding functionality.
+- Maintaining video metadata during application runtime.
+- Providing video listing and video details APIs.
+- Making video files accessible for playback.
 
-**Development note:** This describes the intended prototype architecture. Actual implementation status may vary by component.
+### 8.3 Video Processing Layer
 
-## Project Folder Structure
+FFmpeg handles video conversion.
 
-The RamedoX project is organized into separate frontend and backend directories.
+The Python backend invokes FFmpeg through subprocess functionality to generate the required video resolutions.
+
+### 8.4 Playback Layer
+
+The browser-based player uses HTML5 video playback to load and play the generated video files.
+
+The prototype supports testing 360p and 720p versions.
+
+## 9. Basic System Workflow
+
+The current prototype follows this workflow:
+
+1. A user selects a video through the upload testing page.
+2. The frontend sends the video to the FastAPI backend.
+3. The backend receives and saves the original video.
+4. The backend invokes FFmpeg.
+5. FFmpeg generates 360p and 720p versions.
+6. The backend makes the generated video files available.
+7. The video player loads the available video.
+8. The viewer can switch between 360p and 720p.
+9. Playback is tested under different network conditions.
+
+## 10. Project Folder Structure
+
+The current project structure is organized as follows:
 
 ```text
 ramedox-prototype/
@@ -149,399 +162,476 @@ ramedox-prototype/
 ├── backend/
 │   ├── main.py
 │   ├── transcode.py
+│   ├── requirements.txt
 │   └── uploads/
 │
-├── frontend/
+├── Frontend/
 │   ├── index.html
 │   └── player.html
 │
-├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
 ### Directory Description
 
-- `backend/`: Contains backend application logic.
-- `main.py`: Contains FastAPI application and API endpoints.
-- `transcode.py`: Handles video conversion using FFmpeg.
-- `uploads/`: Stores uploaded or processed video files.
-- `frontend/`: Contains the user interface.
-- `index.html`: Provides the video upload and listing interface.
-- `player.html`: Provides the video playback interface.
-- `requirements.txt`: Lists Python dependencies.
-- `README.md`: Contains project documentation.
+| File / Directory | Purpose |
+|---|---|
+| `backend/` | Backend application |
+| `backend/main.py` | FastAPI application and API endpoints |
+| `backend/transcode.py` | FFmpeg video transcoding logic |
+| `backend/requirements.txt` | Python dependencies |
+| `backend/uploads/` | Local uploaded and processed video storage |
+| `Frontend/` | Basic frontend testing pages |
+| `Frontend/index.html` | Video upload testing page |
+| `Frontend/player.html` | Video playback testing page |
+| `README.md` | Project documentation |
+| `.gitignore` | Files excluded from Git tracking |
 
-**Note:** Update this structure if your actual repository has a different folder or file arrangement.
+## 11. Backend Implementation
 
-
-## Backend Overview
-
-The backend of RamedoX is developed using Python and FastAPI.
-
-It is responsible for handling communication between the frontend and the video processing system.
+The RamedoX backend uses Python and FastAPI.
 
 ### Main Responsibilities
 
-- Accept video upload requests.
-- Handle uploaded video files.
-- Manage video-related information.
-- Coordinate video processing through FFmpeg.
-- Provide video information through API endpoints.
-- Make video files available for playback.
+- Handle incoming video uploads.
+- Save original video files.
+- Trigger video transcoding.
+- Maintain video metadata in application memory.
+- Return information about uploaded videos.
+- Provide access to processed video files.
 
-The backend is designed to keep application logic separate from the frontend interface.
+### Backend Files
 
+**`main.py`**
 
+Contains the FastAPI application, upload handling, video listing, video details, and upload directory access.
 
-## FastAPI Setup
+**`transcode.py`**
 
-FastAPI is used to build the backend API services of RamedoX.
+Contains the video conversion functionality that uses FFmpeg to generate different video resolutions.
+
+**`requirements.txt`**
+
+Contains the Python packages required by the backend.
+
+## 12. FastAPI Configuration
+
+FastAPI provides the API layer for the RamedoX prototype.
 
 ### Why FastAPI?
 
-- Simple and easy-to-use Python framework.
-- Supports REST API development.
-- Provides automatic API documentation.
-- Supports asynchronous request handling.
-- Integrates with Python libraries.
+- Simple Python-based API development.
+- Automatic API documentation.
+- Support for asynchronous request handling.
+- Integration with Python libraries.
+- Suitable for building backend services.
 
-### Backend Setup
+### Dependencies
 
-1. Install Python.
-2. Open the project directory.
-3. Navigate to the backend directory.
-4. Install the required Python packages.
-5. Start the FastAPI application.
+The current `backend/requirements.txt` includes:
 
-FastAPI provides the foundation for handling video-related requests in RamedoX.
+```text
+fastapi
+uvicorn
+python-multipart
+```
 
-## Video Upload Workflow
+## 13. Video Upload Functionality
 
-Video uploading is one of the main functionalities planned for RamedoX.
+Video uploading is one of the core implemented features.
 
-### Upload Process
+### Upload Workflow
 
-1. User opens the RamedoX frontend.
-2. User selects a video file.
-3. Frontend sends the selected file to the backend.
-4. FastAPI receives the upload request.
-5. Backend handles the uploaded video.
-6. Video information can be made available to the application.
+1. Open the upload testing page.
+2. Select a video file.
+3. Submit the upload request.
+4. FastAPI receives the uploaded video.
+5. The backend saves the original file.
+6. The backend processes the video through FFmpeg.
+7. The application returns the upload result and video information.
 
-### Main Components
+### Implementation Status
 
-- Frontend upload interface.
-- FastAPI upload endpoint.
-- File handling logic.
-- Video storage directory.
+**Implemented and tested successfully.**
 
-The upload workflow provides the starting point for video processing and playback.
+The upload API was tested, and successful upload responses were received with HTTP 200.
 
+## 14. Video Storage
 
-## Video Storage
-
-RamedoX uses a local directory approach for storing video files in its prototype.
+The current prototype uses local file storage.
 
 ### Storage Responsibilities
 
-- Store uploaded video files.
-- Maintain processed video files.
-- Organize video files for application access.
-- Make stored videos available for playback.
+- Store original uploaded videos.
+- Store generated 360p versions.
+- Store generated 720p versions.
+- Make video files available to the playback system.
 
-### Storage Directory
+### Current Limitation
 
-The backend includes an `uploads/` directory for video file storage.
+Video metadata is maintained in application memory rather than a persistent database.
 
-### Future Improvements
+This means metadata may be lost when the backend application restarts. Persistent database storage is planned for a future development stage.
 
-- Cloud-based video storage.
-- Better file organization.
-- Storage usage management.
-- File cleanup and deletion functionality.
-- Secure access to stored videos.
+Cloud storage and advanced storage management are also future improvements.
 
-Cloud storage and advanced storage management are future improvements unless implemented separately.
+## 15. FFmpeg Integration
 
-
-## FFmpeg Integration
-
-FFmpeg is used for video processing and conversion in RamedoX.
-
-FFmpeg is a multimedia framework that supports video and audio processing.
-
-### Purpose of FFmpeg
-
-- Convert video files into different formats.
-- Change video resolution.
-- Process video and audio streams.
-- Generate different quality versions of videos.
-
-### RamedoX Integration
-
-The backend uses Python subprocess functionality to execute FFmpeg commands.
-
-The `transcode.py` file is responsible for coordinating video conversion tasks.
-
-FFmpeg integration helps explore multiple video quality options for users with different internet speeds.
-
-
-## 360p Video Transcoding
-
-RamedoX explores 360p video transcoding to provide a lower-resolution video option.
-
-### Benefits of 360p
-
-- Requires less bandwidth than higher-resolution video in comparable encoding conditions.
-- Can reduce video data usage.
-- Can be useful for users with slower internet connections.
-- Provides an alternative to higher-resolution playback.
-
-### Processing
-
-The backend uses FFmpeg to explore conversion of uploaded videos into 360p output.
-
-The generated video can be used by the playback interface when the feature is implemented and tested successfully.
-
-
-## 720p Video Transcoding
-
-RamedoX also explores 720p video transcoding for users who prefer higher video quality.
-
-### Benefits of 720p
-
-- Provides higher visual detail than 360p.
-- Offers an alternative for users with suitable internet connectivity.
-- Supports better viewing quality on larger displays.
-
-### Processing
-
-FFmpeg is used to process videos and generate a 720p version.
-
-The 720p output is intended to provide a higher-quality playback option alongside 360p.
-
-
-## Video Playback
-
-Video playback is an important part of the RamedoX user experience.
-
-The project explores browser-based video playback using the HTML5 video element.
-
-### Playback Responsibilities
-
-- Display available video files.
-- Load the selected video.
-- Provide standard playback controls.
-- Allow users to play and pause videos.
-- Support available video quality options when implemented.
-
-### Future Scope
-
-Adaptive video streaming can be explored to improve playback under changing network conditions.
-
-HLS.js may be considered for HLS playback if HLS streaming is implemented.
-
-
-## Frontend Overview
-
-The RamedoX frontend provides the user interface for interacting with the video-sharing application.
-
-It is built using HTML, CSS, and JavaScript.
+FFmpeg is used for video processing and conversion.
 
 ### Main Responsibilities
 
-- Provide a video upload interface.
-- Communicate with backend APIs.
-- Display video-related information.
-- Provide a video playback page.
-- Create a simple and user-friendly experience.
+- Read uploaded video files.
+- Process video and audio streams.
+- Change video resolution.
+- Generate multiple video quality versions.
+- Produce video files suitable for browser playback.
 
-### Frontend Components
+### Integration
 
-- `index.html`: Main application interface.
-- `player.html`: Video playback interface.
+The backend uses Python subprocess functionality to execute FFmpeg commands.
 
-The frontend communicates with the backend to perform video-related operations.
+The `transcode.py` file coordinates the transcoding process.
 
+**Implementation status:** FFmpeg integration has been successfully tested.
 
-## API Endpoints
+## 16. 360p Video Transcoding
 
-RamedoX uses FastAPI to provide backend API functionality.
+The prototype generates a 360p video version from the uploaded original video.
 
-The main API operations are:
+### Purpose
 
-| Operation | Purpose |
-|---|---|
-| Video Upload | Accept uploaded video files |
-| Video Listing | Retrieve available video information |
-| Video Details | Retrieve information about a selected video |
+- Provide a lower-resolution playback option.
+- Explore reduced bandwidth usage.
+- Support testing under slower network conditions.
+- Give viewers an alternative to higher-resolution playback.
+
+### Testing Status
+
+- 360p output generated successfully.
+- Output video resolution verified.
+- Browser playback verified.
+- Slow 3G playback tested successfully.
+
+## 17. 720p Video Transcoding
+
+The prototype also generates a 720p video version.
+
+### Purpose
+
+- Provide a higher-resolution playback option.
+- Offer better visual detail than 360p.
+- Support users with suitable network connectivity.
+
+### Testing Status
+
+- 720p output generated successfully.
+- Output video resolution verified.
+- Browser playback verified.
+- Slow 3G playback tested successfully.
+
+## 18. Video Playback
+
+The prototype uses the browser's HTML5 video functionality.
+
+### Playback Capabilities Tested
+
+- Loading generated video files.
+- Playing and pausing videos.
+- Playing the 360p version.
+- Playing the 720p version.
+- Switching between available quality options.
+- Loading video content using HTTP range requests.
+
+The browser successfully returned HTTP 206 Partial Content during video playback testing.
+
+### Future Scope
+
+Adaptive bitrate streaming and HLS-based playback can be explored in future development stages.
+
+These capabilities are not part of the currently verified implementation.
+
+## 19. Video Quality Switching
+
+Quality switching was tested through the basic video player page.
+
+### Available Quality Options
+
+- 360p
+- 720p
+
+### Testing Results
+
+- 360p playback verified.
+- 720p playback verified.
+- Switching between the two quality options verified.
+- Both video versions played successfully.
+
+The current implementation provides quality selection between generated versions. It should not be confused with fully automatic adaptive bitrate streaming.
+
+## 20. API Endpoints
+
+The current FastAPI backend provides the following main API endpoints:
+
+| HTTP Method | Endpoint | Purpose |
+|---|---|---|
+| POST | `/upload` | Upload and process a video |
+| GET | `/videos` | Retrieve the uploaded video list |
+| GET | `/videos/{video_id}` | Retrieve details of a particular video |
 
 ### API Responsibilities
 
-- Receive frontend requests.
-- Validate and handle incoming data.
-- Process video-related operations.
-- Return appropriate responses.
+- Receive video upload requests.
+- Handle video files.
+- Return upload results.
+- Retrieve video listing information.
+- Retrieve individual video details.
 
-**Note:** Refer to `backend/main.py` for the exact HTTP methods and endpoint URLs. Only endpoints implemented in the source code should be considered available.
+### API Documentation
 
+FastAPI automatically provides interactive API documentation.
 
-
-## Installation Instructions
-
-Follow these steps to set up the RamedoX project locally.
-
-### Prerequisites
-
-- Python installed on your system.
-- Git installed on your system.
-- FFmpeg installed and accessible through the system PATH.
-- A code editor such as Visual Studio Code.
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/theharshadramayane-ship-IT/RamedoX.git
-```
-
-### Navigate to the Project
-
-```bash
-cd RamedoX
-```
-
-### Install Python Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Make sure the required dependencies and FFmpeg are installed before running the application.
-
-
-
-## Running the Project
-
-After installing the required dependencies, the backend application can be started locally.
-
-### Step 1: Open the Backend Directory
-
-```bash
-cd backend
-```
-
-### Step 2: Start the FastAPI Server
-
-If the FastAPI application instance is named `app` inside `main.py`, use:
-
-```bash
-uvicorn main:app --reload
-```
-
-### Step 3: Open API Documentation
-
-Visit the following address in your browser:
+Open:
 
 ```text
 http://127.0.0.1:8000/docs
 ```
 
-### Step 4: Open the Frontend
+## 21. Installation Instructions
 
-Open the frontend HTML files in a browser or use a local development server.
+### Prerequisites
 
-**Note:** These instructions assume the project has the required dependencies, files, and configuration in place.
+Install the following tools:
 
+- Python
+- Git
+- FFmpeg
+- Visual Studio Code or another code editor
 
+Make sure FFmpeg is accessible through the system PATH.
 
-## Testing Documentation
+### Step 1: Clone the Repository
 
-Testing is important to verify the functionality and reliability of RamedoX.
+```bash
+git clone https://github.com/theharshadramayane-ship-IT/RamedoX.git
+```
 
-### Areas to Test
+### Step 2: Navigate to the Project
 
-1. Backend server startup.
-2. API endpoint responses.
-3. Video file upload.
-4. Uploaded file storage.
-5. FFmpeg video conversion.
-6. 360p video output.
-7. 720p video output.
-8. Browser-based video playback.
+```bash
+cd RamedoX
+```
 
-### Testing Goals
+### Step 3: Navigate to the Backend
 
-- Identify errors during video uploading.
-- Verify video processing results.
-- Check whether generated files can be played.
-- Improve application reliability.
+```bash
+cd backend
+```
 
-Testing results should be documented as features are implemented and verified.
+### Step 4: Install Dependencies
 
+```bash
+python -m pip install -r requirements.txt
+```
 
-## Future Improvements
+### Step 5: Verify FFmpeg
 
-RamedoX can be extended with additional features to improve performance, usability, and scalability.
+```bash
+ffmpeg -version
+```
 
-### Planned Enhancements
+If FFmpeg is installed correctly, its version and configuration information will be displayed.
+
+## 22. Running the Project
+
+The backend and frontend testing server run separately.
+
+### Terminal 1: Start the Backend
+
+Open PowerShell and run:
+
+```powershell
+cd C:\Users\PC\Desktop\ramedox-prototype\backend
+```
+
+Start FastAPI:
+
+```powershell
+python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
+```
+
+Backend address:
+
+```text
+http://127.0.0.1:8000
+```
+
+API documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### Terminal 2: Start the Frontend Testing Server
+
+Open another PowerShell window:
+
+```powershell
+cd C:\Users\PC\Desktop\ramedox-prototype
+```
+
+Start the local frontend server:
+
+```powershell
+python -m http.server 3000 --directory Frontend
+```
+
+Open the upload testing page:
+
+```text
+http://localhost:3000/index.html
+```
+
+The frontend testing server runs on port 3000, while the FastAPI backend runs on port 8000.
+
+## 23. Testing and Verification
+
+Testing was performed to verify the main prototype workflow.
+
+### Functional Testing Checklist
+
+| Test Case | Expected Result | Actual Status |
+|---|---|---|
+| Backend startup | FastAPI starts successfully | Passed |
+| API documentation | Swagger UI opens | Passed |
+| Video upload | Video is uploaded successfully | Passed |
+| Original file storage | Original video is saved | Passed |
+| FFmpeg integration | FFmpeg processes the video | Passed |
+| 360p transcoding | 360p output is generated | Passed |
+| 720p transcoding | 720p output is generated | Passed |
+| Video playback | Generated video plays in browser | Passed |
+| Quality switching | 360p and 720p can be selected | Passed |
+| Video listing | Uploaded videos are returned | Passed |
+| Video details | Individual video details are returned | Passed |
+| HTTP range request | Partial content response is received | Passed |
+
+### Slow 3G Network Testing
+
+Chrome Developer Tools were used to simulate a Slow 3G network connection.
+
+| Test | Result |
+|---|---|
+| Slow 3G network throttling | Configured |
+| 360p playback | Passed |
+| 720p playback | Passed |
+
+Both quality options played successfully during the local browser throttling tests.
+
+**Testing limitation:** Browser throttling is a simulated network test. It does not establish performance under every real-world mobile network condition.
+
+## 24. Current Development Status
+
+As of December 2, 2026, the core video-processing prototype has been implemented and tested.
+
+### Completed
+
+- [x] Project setup.
+- [x] FastAPI backend setup.
+- [x] Video upload API.
+- [x] Original video storage.
+- [x] FFmpeg integration.
+- [x] 360p video transcoding.
+- [x] 720p video transcoding.
+- [x] Browser-based video playback.
+- [x] 360p and 720p quality switching.
+- [x] Video listing API.
+- [x] Individual video details API.
+- [x] HTTP 206 Partial Content verification.
+- [x] Slow 3G testing for both resolutions.
+
+### Not Yet Implemented
+
+- [ ] Complete frontend user interface.
+- [ ] User registration and authentication.
+- [ ] Persistent database integration.
+- [ ] Creator and viewer account management.
+- [ ] Video search and categories.
+- [ ] Video thumbnails.
+- [ ] Cloud video storage.
+- [ ] Adaptive bitrate streaming.
+- [ ] HLS-based streaming.
+- [ ] Background transcoding job management.
+- [ ] Production deployment.
+- [ ] Production-level performance and scalability testing.
+
+## 25. Future Improvements
+
+RamedoX can be extended with additional features as development progresses.
+
+### Frontend Improvements
+
+- Complete responsive user interface.
+- Improved upload experience.
+- Video listing and viewing pages.
+- Better playback controls.
+
+### Backend Improvements
+
+- Persistent database integration.
+- User authentication and authorization.
+- Improved video metadata management.
+- Better error handling and validation.
+- Secure file handling.
+
+### Video Infrastructure Improvements
 
 - Adaptive bitrate streaming.
-- HLS-based video streaming.
-- Cloud video storage.
-- User registration and authentication.
-- Video search functionality.
-- Video categories and playlists.
-- Video thumbnails.
-- Improved video management.
-- Database integration.
-- Video analytics.
-- Responsive user interface.
-- Better error handling and security.
+- HLS-based video delivery.
+- Cloud-based video storage.
+- Background transcoding workers.
+- Video processing queues.
+- Storage management and cleanup.
 
-These improvements represent the possible future direction of the project and are not necessarily available in the current prototype.
+### Scalability Improvements
 
+Advanced technologies such as message queues, distributed storage, and scalable video-processing infrastructure may be evaluated when the core application requirements justify them.
 
-## Contribution Guidelines
+## 26. Contribution Guidelines
 
-Contributions and suggestions are welcome to improve RamedoX.
+Contributions and suggestions are welcome.
 
 ### How to Contribute
 
 1. Fork the repository.
 2. Clone your fork.
-3. Create a new feature branch.
+3. Create a feature branch.
 4. Make your changes.
-5. Test your changes.
-6. Commit your changes with a meaningful message.
+5. Test the changes.
+6. Commit with a meaningful message.
 7. Push your branch.
 8. Open a Pull Request.
 
 ### Contribution Best Practices
 
-- Write clean and understandable code.
+- Keep code readable and maintainable.
 - Follow the existing project structure.
 - Test changes before submitting them.
-- Avoid committing unnecessary files.
-- Explain the purpose of each change.
+- Avoid committing generated video files or unnecessary dependencies.
+- Document important implementation changes.
 
-All contributions should help improve the functionality, performance, or documentation of RamedoX.
-
-
-## License and Project Status
-
-### Project Status
-
-RamedoX is a video-sharing platform prototype focused on video uploading, video processing, and playback.
-
-The project is under development. Some features may be incomplete or planned for future implementation.
-
-### License
+## 27. License
 
 A license has not yet been specified for this repository.
 
-A suitable open-source license can be selected and added to the repository in a separate `LICENSE` file.
+A suitable open-source license can be selected and added in a separate `LICENSE` file.
 
-### Project Goal
+## 28. Project Goal
 
-The long-term goal of RamedoX is to explore a simple and efficient video-sharing experience with multiple video quality options.
+The immediate goal of RamedoX is to establish a reliable video upload, processing, and playback workflow.
+
+The prototype demonstrates the generation and playback of multiple video resolutions and provides a foundation for future development of a more complete video-sharing platform.
+
+---
+
+**RamedoX — Building the foundation for accessible video sharing.**
