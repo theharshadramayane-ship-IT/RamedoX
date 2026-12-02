@@ -138,3 +138,38 @@ RamedoX follows a frontend and backend architecture.
 6. User selects and watches a video.
 
 **Development note:** This describes the intended prototype architecture. Actual implementation status may vary by component.
+
+## Project Folder Structure
+
+The RamedoX project is organized into separate frontend and backend directories.
+
+```text
+ramedox-prototype/
+│
+├── backend/
+│   ├── main.py
+│   ├── transcode.py
+│   └── uploads/
+│
+├── frontend/
+│   ├── index.html
+│   └── player.html
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+### Directory Description
+
+- `backend/`: Contains backend application logic.
+- `main.py`: Contains FastAPI application and API endpoints.
+- `transcode.py`: Handles video conversion using FFmpeg.
+- `uploads/`: Stores uploaded or processed video files.
+- `frontend/`: Contains the user interface.
+- `index.html`: Provides the video upload and listing interface.
+- `player.html`: Provides the video playback interface.
+- `requirements.txt`: Lists Python dependencies.
+- `README.md`: Contains project documentation.
+
+**Note:** Update this structure if your actual repository has a different folder or file arrangement.
