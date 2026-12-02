@@ -452,3 +452,29 @@ http://127.0.0.1:8000/docs
 Open the frontend HTML files in a browser or use a local development server.
 
 **Note:** These instructions assume the project has the required dependencies, files, and configuration in place.
+
+
+
+## Testing Documentation
+
+Testing is important to verify the functionality and reliability of RamedoX.
+
+### Areas to Test
+
+1. Backend server startup.
+2. API endpoint responses.
+3. Video file upload.
+4. Uploaded file storage.
+5. FFmpeg video conversion.
+6. 360p video output.
+7. 720p video output.
+8. Browser-based video playback.
+
+### Testing Goals
+
+- Identify errors during video uploading.
+- Verify video processing results.
+- Check whether generated files can be played.
+- Improve application reliability.
+
+Testing results should be documented as features are implemented and verified.
