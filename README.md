@@ -385,3 +385,36 @@ The main API operations are:
 - Return appropriate responses.
 
 **Note:** Refer to `backend/main.py` for the exact HTTP methods and endpoint URLs. Only endpoints implemented in the source code should be considered available.
+
+
+
+## Installation Instructions
+
+Follow these steps to set up the RamedoX project locally.
+
+### Prerequisites
+
+- Python installed on your system.
+- Git installed on your system.
+- FFmpeg installed and accessible through the system PATH.
+- A code editor such as Visual Studio Code.
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/theharshadramayane-ship-IT/RamedoX.git
+```
+
+### Navigate to the Project
+
+```bash
+cd RamedoX
+```
+
+### Install Python Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Make sure the required dependencies and FFmpeg are installed before running the application.
