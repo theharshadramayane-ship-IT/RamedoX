@@ -500,3 +500,29 @@ RamedoX can be extended with additional features to improve performance, usabili
 - Better error handling and security.
 
 These improvements represent the possible future direction of the project and are not necessarily available in the current prototype.
+
+
+## Contribution Guidelines
+
+Contributions and suggestions are welcome to improve RamedoX.
+
+### How to Contribute
+
+1. Fork the repository.
+2. Clone your fork.
+3. Create a new feature branch.
+4. Make your changes.
+5. Test your changes.
+6. Commit your changes with a meaningful message.
+7. Push your branch.
+8. Open a Pull Request.
+
+### Contribution Best Practices
+
+- Write clean and understandable code.
+- Follow the existing project structure.
+- Test changes before submitting them.
+- Avoid committing unnecessary files.
+- Explain the purpose of each change.
+
+All contributions should help improve the functionality, performance, or documentation of RamedoX.
