@@ -263,3 +263,25 @@ The backend includes an `uploads/` directory for video file storage.
 - Secure access to stored videos.
 
 Cloud storage and advanced storage management are future improvements unless implemented separately.
+
+
+## FFmpeg Integration
+
+FFmpeg is used for video processing and conversion in RamedoX.
+
+FFmpeg is a multimedia framework that supports video and audio processing.
+
+### Purpose of FFmpeg
+
+- Convert video files into different formats.
+- Change video resolution.
+- Process video and audio streams.
+- Generate different quality versions of videos.
+
+### RamedoX Integration
+
+The backend uses Python subprocess functionality to execute FFmpeg commands.
+
+The `transcode.py` file is responsible for coordinating video conversion tasks.
+
+FFmpeg integration helps explore multiple video quality options for users with different internet speeds.
