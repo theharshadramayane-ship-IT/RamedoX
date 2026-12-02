@@ -45,3 +45,15 @@ The project focuses on:
 - Improving the viewing experience for users with limited internet bandwidth.
 
 **Development note:** Features that are not yet implemented or tested will be documented as planned or in progress.
+
+## Project Objectives
+
+The main objectives of RamedoX are:
+
+1. To develop a simple video-sharing platform prototype.
+2. To allow users to upload video files.
+3. To explore video processing using FFmpeg.
+4. To generate different video resolutions, such as 360p and 720p.
+5. To provide a simple video playback interface.
+6. To explore ways to reduce bandwidth usage through lower-resolution video options.
+7. To build practical experience with backend development and video processing.
