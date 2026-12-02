@@ -363,3 +363,25 @@ It is built using HTML, CSS, and JavaScript.
 - `player.html`: Video playback interface.
 
 The frontend communicates with the backend to perform video-related operations.
+
+
+## API Endpoints
+
+RamedoX uses FastAPI to provide backend API functionality.
+
+The main API operations are:
+
+| Operation | Purpose |
+|---|---|
+| Video Upload | Accept uploaded video files |
+| Video Listing | Retrieve available video information |
+| Video Details | Retrieve information about a selected video |
+
+### API Responsibilities
+
+- Receive frontend requests.
+- Validate and handle incoming data.
+- Process video-related operations.
+- Return appropriate responses.
+
+**Note:** Refer to `backend/main.py` for the exact HTTP methods and endpoint URLs. Only endpoints implemented in the source code should be considered available.
