@@ -215,3 +215,25 @@ FastAPI is used to build the backend API services of RamedoX.
 5. Start the FastAPI application.
 
 FastAPI provides the foundation for handling video-related requests in RamedoX.
+
+## Video Upload Workflow
+
+Video uploading is one of the main functionalities planned for RamedoX.
+
+### Upload Process
+
+1. User opens the RamedoX frontend.
+2. User selects a video file.
+3. Frontend sends the selected file to the backend.
+4. FastAPI receives the upload request.
+5. Backend handles the uploaded video.
+6. Video information can be made available to the application.
+
+### Main Components
+
+- Frontend upload interface.
+- FastAPI upload endpoint.
+- File handling logic.
+- Video storage directory.
+
+The upload workflow provides the starting point for video processing and playback.
