@@ -83,3 +83,21 @@ The RamedoX prototype focuses on the following features:
 - **Simple User Interface:** Provide a straightforward interface for uploading and watching videos.
 
 **Note:** Some features may still be under development. Their implementation and testing status will be updated as the project progresses.
+
+
+## Technology Stack
+
+RamedoX uses the following technologies for its prototype:
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| FastAPI | Building backend APIs |
+| FFmpeg | Video processing and conversion |
+| HTML | Structuring web pages |
+| CSS | Styling the user interface |
+| JavaScript | Frontend interactions |
+| HTML5 Video | Browser-based video playback |
+| Git and GitHub | Version control and project hosting |
+
+The technology stack may be extended as new requirements are implemented.
