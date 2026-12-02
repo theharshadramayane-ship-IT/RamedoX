@@ -320,3 +320,24 @@ RamedoX also explores 720p video transcoding for users who prefer higher video q
 FFmpeg is used to process videos and generate a 720p version.
 
 The 720p output is intended to provide a higher-quality playback option alongside 360p.
+
+
+## Video Playback
+
+Video playback is an important part of the RamedoX user experience.
+
+The project explores browser-based video playback using the HTML5 video element.
+
+### Playback Responsibilities
+
+- Display available video files.
+- Load the selected video.
+- Provide standard playback controls.
+- Allow users to play and pause videos.
+- Support available video quality options when implemented.
+
+### Future Scope
+
+Adaptive video streaming can be explored to improve playback under changing network conditions.
+
+HLS.js may be considered for HLS playback if HLS streaming is implemented.
