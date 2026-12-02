@@ -173,3 +173,22 @@ ramedox-prototype/
 - `README.md`: Contains project documentation.
 
 **Note:** Update this structure if your actual repository has a different folder or file arrangement.
+
+
+## Backend Overview
+
+The backend of RamedoX is developed using Python and FastAPI.
+
+It is responsible for handling communication between the frontend and the video processing system.
+
+### Main Responsibilities
+
+- Accept video upload requests.
+- Handle uploaded video files.
+- Manage video-related information.
+- Coordinate video processing through FFmpeg.
+- Provide video information through API endpoints.
+- Make video files available for playback.
+
+The backend is designed to keep application logic separate from the frontend interface.
+
