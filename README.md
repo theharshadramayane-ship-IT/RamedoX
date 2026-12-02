@@ -478,3 +478,25 @@ Testing is important to verify the functionality and reliability of RamedoX.
 - Improve application reliability.
 
 Testing results should be documented as features are implemented and verified.
+
+
+## Future Improvements
+
+RamedoX can be extended with additional features to improve performance, usability, and scalability.
+
+### Planned Enhancements
+
+- Adaptive bitrate streaming.
+- HLS-based video streaming.
+- Cloud video storage.
+- User registration and authentication.
+- Video search functionality.
+- Video categories and playlists.
+- Video thumbnails.
+- Improved video management.
+- Database integration.
+- Video analytics.
+- Responsive user interface.
+- Better error handling and security.
+
+These improvements represent the possible future direction of the project and are not necessarily available in the current prototype.
