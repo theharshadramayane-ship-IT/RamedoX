@@ -418,3 +418,37 @@ pip install -r requirements.txt
 ```
 
 Make sure the required dependencies and FFmpeg are installed before running the application.
+
+
+
+## Running the Project
+
+After installing the required dependencies, the backend application can be started locally.
+
+### Step 1: Open the Backend Directory
+
+```bash
+cd backend
+```
+
+### Step 2: Start the FastAPI Server
+
+If the FastAPI application instance is named `app` inside `main.py`, use:
+
+```bash
+uvicorn main:app --reload
+```
+
+### Step 3: Open API Documentation
+
+Visit the following address in your browser:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### Step 4: Open the Frontend
+
+Open the frontend HTML files in a browser or use a local development server.
+
+**Note:** These instructions assume the project has the required dependencies, files, and configuration in place.
