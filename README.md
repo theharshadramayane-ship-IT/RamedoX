@@ -237,3 +237,29 @@ Video uploading is one of the main functionalities planned for RamedoX.
 - Video storage directory.
 
 The upload workflow provides the starting point for video processing and playback.
+
+
+## Video Storage
+
+RamedoX uses a local directory approach for storing video files in its prototype.
+
+### Storage Responsibilities
+
+- Store uploaded video files.
+- Maintain processed video files.
+- Organize video files for application access.
+- Make stored videos available for playback.
+
+### Storage Directory
+
+The backend includes an `uploads/` directory for video file storage.
+
+### Future Improvements
+
+- Cloud-based video storage.
+- Better file organization.
+- Storage usage management.
+- File cleanup and deletion functionality.
+- Secure access to stored videos.
+
+Cloud storage and advanced storage management are future improvements unless implemented separately.
