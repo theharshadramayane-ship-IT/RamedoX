@@ -285,3 +285,21 @@ The backend uses Python subprocess functionality to execute FFmpeg commands.
 The `transcode.py` file is responsible for coordinating video conversion tasks.
 
 FFmpeg integration helps explore multiple video quality options for users with different internet speeds.
+
+
+## 360p Video Transcoding
+
+RamedoX explores 360p video transcoding to provide a lower-resolution video option.
+
+### Benefits of 360p
+
+- Requires less bandwidth than higher-resolution video in comparable encoding conditions.
+- Can reduce video data usage.
+- Can be useful for users with slower internet connections.
+- Provides an alternative to higher-resolution playback.
+
+### Processing
+
+The backend uses FFmpeg to explore conversion of uploaded videos into 360p output.
+
+The generated video can be used by the playback interface when the feature is implemented and tested successfully.
