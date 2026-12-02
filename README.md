@@ -57,3 +57,16 @@ The main objectives of RamedoX are:
 5. To provide a simple video playback interface.
 6. To explore ways to reduce bandwidth usage through lower-resolution video options.
 7. To build practical experience with backend development and video processing.
+
+## Target Audience
+
+RamedoX is designed as a prototype for users who want a simple video-sharing and playback experience.
+
+Potential target users include:
+
+- **Students:** For exploring and sharing educational video content.
+- **Content Creators:** For uploading and sharing video files.
+- **Users with Slow Internet:** For exploring lower-resolution playback options.
+- **Developers:** For learning about video uploading, backend APIs, and video processing.
+
+The current project is a prototype and may be extended to support a wider audience in the future.
