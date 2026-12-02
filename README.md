@@ -341,3 +341,25 @@ The project explores browser-based video playback using the HTML5 video element.
 Adaptive video streaming can be explored to improve playback under changing network conditions.
 
 HLS.js may be considered for HLS playback if HLS streaming is implemented.
+
+
+## Frontend Overview
+
+The RamedoX frontend provides the user interface for interacting with the video-sharing application.
+
+It is built using HTML, CSS, and JavaScript.
+
+### Main Responsibilities
+
+- Provide a video upload interface.
+- Communicate with backend APIs.
+- Display video-related information.
+- Provide a video playback page.
+- Create a simple and user-friendly experience.
+
+### Frontend Components
+
+- `index.html`: Main application interface.
+- `player.html`: Video playback interface.
+
+The frontend communicates with the backend to perform video-related operations.
