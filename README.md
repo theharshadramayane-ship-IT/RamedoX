@@ -101,3 +101,40 @@ RamedoX uses the following technologies for its prototype:
 | Git and GitHub | Version control and project hosting |
 
 The technology stack may be extended as new requirements are implemented.
+
+
+## System Architecture
+
+RamedoX follows a frontend and backend architecture.
+
+### 1. Frontend Layer
+- Provides the video upload interface.
+- Displays available video information.
+- Provides the video playback page.
+- Communicates with the backend APIs.
+
+### 2. Backend Layer
+- Uses Python and FastAPI.
+- Handles video upload requests.
+- Manages video-related information.
+- Coordinates video processing tasks.
+
+### 3. Video Processing Layer
+- Uses FFmpeg for video conversion.
+- Explores generating 360p and 720p versions.
+- Stores processed video files for playback.
+
+### 4. Playback Layer
+- Uses the browser's HTML5 video player.
+- Allows users to watch available video files.
+
+### Basic Workflow
+
+1. User selects and uploads a video.
+2. Frontend sends the video to the backend.
+3. Backend handles the upload.
+4. FFmpeg processes the video into different resolutions.
+5. Processed videos are made available for playback.
+6. User selects and watches a video.
+
+**Development note:** This describes the intended prototype architecture. Actual implementation status may vary by component.
