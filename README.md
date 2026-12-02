@@ -70,3 +70,16 @@ Potential target users include:
 - **Developers:** For learning about video uploading, backend APIs, and video processing.
 
 The current project is a prototype and may be extended to support a wider audience in the future.
+
+## Key Features
+
+The RamedoX prototype focuses on the following features:
+
+- **Video Upload:** Upload video files through the application.
+- **Video Processing:** Process uploaded videos using FFmpeg.
+- **Multiple Resolutions:** Explore 360p and 720p video conversion.
+- **Video Playback:** Provide a browser-based video playback interface.
+- **Video Management:** Maintain information about uploaded videos.
+- **Simple User Interface:** Provide a straightforward interface for uploading and watching videos.
+
+**Note:** Some features may still be under development. Their implementation and testing status will be updated as the project progresses.
