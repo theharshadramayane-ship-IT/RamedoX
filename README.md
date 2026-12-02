@@ -303,3 +303,20 @@ RamedoX explores 360p video transcoding to provide a lower-resolution video opti
 The backend uses FFmpeg to explore conversion of uploaded videos into 360p output.
 
 The generated video can be used by the playback interface when the feature is implemented and tested successfully.
+
+
+## 720p Video Transcoding
+
+RamedoX also explores 720p video transcoding for users who prefer higher video quality.
+
+### Benefits of 720p
+
+- Provides higher visual detail than 360p.
+- Offers an alternative for users with suitable internet connectivity.
+- Supports better viewing quality on larger displays.
+
+### Processing
+
+FFmpeg is used to process videos and generate a 720p version.
+
+The 720p output is intended to provide a higher-quality playback option alongside 360p.
