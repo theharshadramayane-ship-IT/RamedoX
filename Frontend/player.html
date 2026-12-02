@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RamedoX Player</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; }
+    video { width: 100%; border-radius: 8px; background: black; }
+    .quality-btn { padding: 6px 14px; margin: 4px; border: 1px solid #ff0050; background: white; color: #ff0050; border-radius: 4px; cursor: pointer; }
+    .quality-btn.active { background: #ff0050; color: white; }
+  </style>
+</head>
+<body>
+  <h1>RamedoX Player</h1>
+  <video id="video" controls autoplay></video>
+  <div id="qualityControls"></div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const videoId = params.get('id');
+    const video = document.getElementById('video');
+    const qualityControls = document.getElementById('qualityControls');
+
+    async function loadVideo() {
+      const res = await fetch(`http://localhost:8000/videos/${videoId}`);
+      const data = await res.json();
+
+      if (data.error) { alert('Video not found'); return; }
+
+      // Render quality buttons.
+
+      Object.keys(data.qualities).forEach((q, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'quality-btn' + (i === 0 ? ' active' : '');
+        btn.innerText = q;
+        btn.onclick = () => {
+          video.src = 'http://localhost:8000' + data.qualities[q];
+          document.querySelectorAll('.quality-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+        };
+        qualityControls.appendChild(btn);
+      });
+
+      
+      const firstQuality = Object.values(data.qualities)[0];
+      video.src = 'http://localhost:8000' + firstQuality;
+    }
+
+    loadVideo();
+  </script>
+</body>
+</html>

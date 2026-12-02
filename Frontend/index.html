@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RamedoX Upload</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; }
+    h1 { color: #333; }
+    button { padding: 10px 20px; background: #ff0050; color: white; border: none; border-radius: 6px; cursor: pointer; }
+    #status { margin-top: 20px; color: #666; }
+    a { color: #ff0050; }
+  </style>
+</head>
+<body>
+  <h1>RamedoX Upload Video</h1>
+  <input type="file" id="fileInput" accept="video/*">
+  <button onclick="upload()">Upload</button>
+  <div id="status"></div>
+
+  <script>
+    async function upload() {
+      const file = document.getElementById('fileInput').files[0];
+      if (!file) { alert('Select a video first'); return; }
+
+      const status = document.getElementById('status');
+      status.innerText = 'Uploading and transcoding... (may take 1-2 min)';
+
+      const formData = new FormData();
+      formData.append('file', file);
+
+      const res = await fetch('http://localhost:8000/upload', {
+        method: 'POST',
+        body: formData,
+      });
+      const data = await res.json();
+
+      status.innerHTML = `Done! Video ID: ${data.id}<br>
+        <a href="player.html?id=${data.id}">Open Player →</a>`;
+    }
+  </script>
+</body>
+</html>
